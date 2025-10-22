@@ -1,0 +1,22 @@
+{% extends 'layouts/base.html' %}
+
+
+{% block content %}
+
+<h1>WELCOME TO THE DRINKS STATION</h1>
+
+{% for drink in drinks %}
+
+<h1>{{ drink.name_drink }}:</h1>
+<h2>price: ${{ drink.price }}</h2>
+
+{% if drink.alcohol == True %}
+
+<h3>Alcochol: yes ✅</h3>
+{% else %}
+<h3>Alcochol: no ❌</h3>
+
+
+{% endif %}
+{% endfor %}
+{% endblock %}
